@@ -1,0 +1,173 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><script>try{const m=localStorage.getItem('theme');document.documentElement.classList.toggle('dark',m?m=='dark':matchMedia('(prefers-color-scheme: dark)').matches)}catch(e){}</script><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kusa Karthik | Software Engineer and AI Developer</title>
+<meta name="description" content="Portfolio of Kusa Karthik, a CSIT student in Hyderabad seeking software and AI engineering internships and entry-level roles."><meta property="og:title" content="Kusa Karthik, Software Engineer and AI Developer"><meta property="og:description" content="Projects, skills and resume."><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231c2026'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white'>KK</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&family=Newsreader:opsz@6..72&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f3ed;--ink:#1c2026;--blue:#46668c;--line:#c9ccd0;--card:#fffefa}
+.dark{--bg:#14171c;--ink:#eeece5;--blue:#93b2d8;--line:#3a414b;--card:#1d222a}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:19px/1.6 Newsreader,Georgia,serif;overflow-x:hidden}
+h1,h2,h3,nav,.b,button,summary,b{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.6rem,6vw,5.6rem);letter-spacing:-.03em}h2{font-size:clamp(2rem,5vw,4rem);margin-bottom:32px}h3{font-size:1.5rem;margin-bottom:8px}
+a{color:inherit}:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:16px;justify-content:space-between;align-items:center;padding:12px 5vw}
+nav{display:flex;gap:18px;font-size:.85rem}nav a{text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}nav a:hover,nav a.on{border-color:var(--blue)}
+button{background:none;border:1px solid var(--line);color:inherit;padding:8px 14px;cursor:pointer}#menu{display:none}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--blue);z-index:9}
+section{padding:110px 5vw;max-width:1300px;margin:auto}
+#home{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;min-height:90vh;padding-top:40px}
+#home p{max-width:34em;margin:20px 0}.status{color:var(--blue)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.b{display:inline-block;background:var(--ink);color:var(--bg);border:1px solid var(--ink);padding:13px 20px;text-decoration:none;font-size:.95rem;transition:transform .2s}.o{background:none;color:var(--ink)}
+.stage{position:relative;height:min(76vh,660px)}#gl{position:absolute;inset:-12% -18%;width:136%;height:124%;pointer-events:none}
+.stage img{position:relative;display:block;width:82%;height:100%;margin:auto;object-fit:cover;object-position:50% 30%;border-radius:999px 999px 0 0;box-shadow:24px 24px 0 var(--line);transition:transform .2s}
+.lead{font-size:clamp(1.4rem,2.6vw,2.2rem);max-width:30em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.orbit{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;padding:60px 0;list-style:none;min-height:260px;align-content:center}[hidden]{display:none!important}
+.orbit li{border:1px solid var(--line);border-radius:99px;padding:14px 24px;background:var(--card);animation:f 5s ease-in-out infinite alternate}.orbit li:nth-child(even){animation-delay:-2.5s}@keyframes f{to{transform:translateY(-14px)}}
+.p{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;margin-bottom:100px}.flip .art{order:2}
+.art{position:relative;background:#1c2630;color:#dce6f2;aspect-ratio:4/3;display:grid;place-items:center;padding:30px;overflow:hidden;transition:transform .4s}.p:hover .art{transform:scale(1.02) rotate(-.6deg)}.art small{position:absolute;bottom:8px;right:12px;font-size:.75rem}
+pre{font-size:clamp(.8rem,1.6vw,1.1rem);line-height:2}.flow{display:grid;gap:12px;width:70%}.flow i{border:1px solid #7f9bc0;padding:10px 18px;font-style:normal}.flow i:nth-child(even){margin-left:40px}
+.bars{display:flex;gap:12px;align-items:flex-end;height:75%;width:85%}.bars i{flex:1;background:#8fadd1}
+.st{color:var(--blue)}.chips{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;padding:12px 0;font-size:.95rem;border-bottom:1px solid var(--line);margin-bottom:12px}summary{cursor:pointer}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}.two>div{border-top:2px solid var(--ink);padding-top:18px}
+.time{list-style:none;padding:0}.time li{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:30px 0;border-top:1px solid var(--line)}
+.wins{padding:0;list-style:none;font-size:1.4rem}.wins li{padding:18px 0;border-bottom:1px solid var(--line);transition:padding .25s}.wins li:hover{padding-left:18px}
+.cv{display:block;width:100%;max-width:650px;border:1px solid var(--line);margin-top:28px}
+#contact{max-width:none;background:#171b21;color:#f1efe8}#contact .b{background:#f1efe8;color:#171b21}
+#load{position:fixed;inset:0;background:var(--bg);z-index:20;display:grid;place-items:center;font-size:3rem;animation:out .4s .8s forwards}@keyframes out{to{opacity:0;visibility:hidden}}
+#home>div>*{animation:in .8s backwards}#home h1{animation-delay:.9s}#home p{animation-delay:1.05s}@keyframes in{from{opacity:0;transform:translateY(24px)}}
+#cur{position:fixed;width:28px;height:28px;margin:-14px;border:1px solid var(--blue);border-radius:50%;pointer-events:none;z-index:10;left:-50px}
+@media(pointer:coarse){#cur{display:none}}
+@media(max-width:900px){#home,.p,.two{grid-template-columns:1fr}.flip .art{order:0}#menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);padding:20px 5vw;flex-direction:column}nav.open{display:flex}section{padding:70px 6vw}.stage{height:520px}#gl{inset:0;width:100%;height:100%}.time li{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}#load,#cur{display:none}}
+</style></head><body>
+<div id="load" aria-hidden="true">KK</div><div id="bar"></div><div id="cur"></div>
+<a class="skip" href="#about">Skip to content</a><header><b>Kusa Karthik</b><nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#achievements">Achievements</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav><span><button id="theme">Theme</button> <button id="menu" aria-expanded="false">Menu</button></span></header>
+<main><section id="home"><div><p class="status" id="status"></p><span class="name">Kusa Karthik</span><h1>Building ideas into intelligent digital experiences.</h1><p>Hi, I’m Karthik, an aspiring Software Engineer passionate about building intelligent applications, modern web experiences and practical AI-powered solutions.</p><p><b>Software Engineer | AI Developer | Full-Stack Builder</b></p><div class="row"><a class="b" href="#projects">Explore projects</a><a class="b o" href="resume.pdf" download="Kusa_Karthik_Resume.pdf">Download resume</a></div></div>
+<div class="stage"><canvas id="gl" aria-hidden="true"></canvas><img id="me" src="karthik.jpg" alt="Kusa Karthik in a dark blazer, holding a college award"></div></section>
+<section id="about"><h2>About me</h2><p class="lead">I’m a B.Tech Computer Science and Information Technology student at Sri Indu College of Engineering and Technology, in Hyderabad. I like turning real problems into working software: AI-powered code analysis tools, dashboards and responsive web apps.</p><p class="row">I focus on full-stack development, AI, software engineering, and data structures and algorithms. I’m looking for software or AI engineering internships and entry-level roles.</p></section>
+<section id="skills"><h2>What I work with</h2><div class="tabs"><button data-i="0" aria-pressed="true">Languages</button><button data-i="1" aria-pressed="false">Frontend</button><button data-i="2" aria-pressed="false">Backend</button><button data-i="3" aria-pressed="false">Databases</button><button data-i="4" aria-pressed="false">AI and ML</button><button data-i="5" aria-pressed="false">Tools</button><button data-i="6" aria-pressed="false">CS fundamentals</button><button data-i="7" aria-pressed="false">Soft skills</button></div><ul class="orbit"><li>Python</li><li>Java</li><li>C</li><li>JavaScript (ES6+)</li><li>TypeScript</li></ul><ul class="orbit" hidden><li>HTML5</li><li>CSS3</li><li>React.js</li><li>Angular</li><li>Tailwind CSS</li><li>Bootstrap</li></ul><ul class="orbit" hidden><li>FastAPI</li><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>JWT Authentication</li></ul><ul class="orbit" hidden><li>PostgreSQL</li><li>SQL</li><li>MongoDB</li><li>Firebase</li><li>SQLite</li></ul><ul class="orbit" hidden><li>Gemini API</li><li>OpenAI API</li><li>Retrieval-Augmented Generation (RAG)</li><li>Machine Learning</li></ul><ul class="orbit" hidden><li>Git</li><li>GitHub</li><li>Visual Studio Code</li><li>Vercel</li></ul><ul class="orbit" hidden><li>Data Structures and Algorithms</li><li>Object-Oriented Programming</li><li>DBMS</li><li>Operating Systems</li><li>Computer Networks</li></ul><ul class="orbit" hidden><li>Problem Solving</li><li>Communication</li><li>Teamwork</li><li>Leadership</li><li>Time Management</li></ul></section>
+<section id="projects"><h2>Selected projects</h2><article class="p "><figure><div class="art"><img src="repopilot.jpg" alt="RepoPilot AI dashboard"></div><figcaption>Dashboard before a repository is added</figcaption></figure><div><h3>RepoPilot AI</h3><p class="st">AI repository analysis platform</p><p>Scans a software repository and helps you analyse and review its code.</p><ul class="chips"><li>React.js</li><li>Vite</li><li>Python</li><li>FastAPI</li><li>SQLite</li><li>Gemini API</li></ul><details><summary>What it does</summary><ul><li>Repository scanning and code analysis</li><li>Bug detection and code review</li><li>Security and dependency analysis</li><li>Optional Gemini AI integration</li></ul></details><p class="row"><a class="b" href="https://repo-pilot-ai-9kbb.vercel.app/" target="_blank" rel="noopener">Open live demo</a><a class="b o" href="https://github.com/kusakarthikreddy62/RepoPilot-AI" target="_blank" rel="noopener">View code</a></p></div></article><article class="p flip"><figure><div class="art"><img src="jobpilot.jpg" alt="My Job Pilot job discovery filters"></div><figcaption>Job discovery and search filters</figcaption></figure><div><h3>My Job Pilot</h3><p class="st">In development</p><p>A job and internship discovery platform. You finish each application on the original site; it never applies for you.</p><ul class="chips"><li>Python</li><li>FastAPI</li><li>React.js</li><li>AI APIs</li></ul><details><summary>What it does</summary><ul><li>Goal: personalised discovery and filtering</li><li>Goal: resume to job description matching</li><li>Goal: AI-assisted application preparation</li><li>Goal: application tracking</li></ul></details><p class="row"><a class="b" href="https://my-job-pilot.web.app/" target="_blank" rel="noopener">Open live site</a></p></div></article><article class="p "><figure><div class="art"><img src="vip.jpg" alt="VIP eTechno Academy CRM sign-in screen"></div><figcaption>Sign-in screen in demo mode; figures shown are sample data</figcaption></figure><div><h3>VIP eTechno Academy CRM</h3><p class="st">Frontend live with mock data, backend in progress</p><p>A responsive CRM interface for an educational coaching centre.</p><ul class="chips"><li>React.js</li><li>Vite</li><li>Tailwind CSS</li><li>React Router</li><li>Recharts</li></ul><details><summary>What it does</summary><ul><li>Role-based dashboards</li><li>Students, admissions, fees and attendance</li><li>Academics, communication and reports</li><li>Charts, dark mode, English and Telugu</li></ul></details><p class="row"><a class="b" href="https://vip-seven-lac.vercel.app/login" target="_blank" rel="noopener">Open live demo</a><a class="b o" href="https://github.com/kusakarthikreddy62/vip" target="_blank" rel="noopener">View code</a></p></div></article><div class="two"><div><h3>EliteCommerce</h3><p>E-commerce site with product search, category filtering, wishlist, cart, checkout and profile interfaces. HTML, CSS, JavaScript.</p><p class="row"><a class="b o" href="https://ecommerefrontend-seven.vercel.app/" target="_blank" rel="noopener">Open live demo</a></p></div><div><h3>Tejas Junior College</h3><p>College website with faculty, facilities, campus and student application sections. HTML, CSS, JavaScript.</p><p class="row"><a class="b o" href="https://tejasacademy.netlify.app/" target="_blank" rel="noopener">Open live site</a></p></div></div></section>
+<section id="education"><h2>Education</h2><ol class="time"><li><b>2024 to 2028</b><div><h3>B.Tech, Computer Science and Information Technology</h3><p>Sri Indu College of Engineering and Technology, September 2024 to May 2028. CGPA 8.5/10</p></div></li><li><b>2022 to 2024</b><div><h3>Intermediate, MPC</h3><p>Tejas Junior College. 934/1000 (93.4%)</p></div></li><li><b>2022</b><div><h3>Secondary School Certificate</h3><p>Avanthi High School, May 2022. GPA 9.3/10</p></div></li></ol></section>
+<section id="achievements"><h2>Certifications and achievements</h2><ul class="wins"><li>Apna College: Alpha DSA with Java (completed)</li><li>HackerRank: JavaScript (Basic) skill certification</li><li>HackerRank: Java (Basic) skill certification</li><li>Smart India Hackathon: selected twice in the college internal hackathon</li><li>Bharatiya Antariksh Hackathon 2026: Certificate of Participation, ISRO / Hack2skill</li></ul><h2 class="row">Coding profiles</h2><p>See my repositories and problem-solving practice at the source.</p><p class="row"><a class="b" href="https://github.com/kusakarthikreddy62" target="_blank" rel="noopener">GitHub profile</a><a class="b o" href="https://leetcode.com/u/kusakarthik/" target="_blank" rel="noopener">LeetCode profile</a></p></section>
+<section id="resume"><h2>Resume</h2><a class="b" href="resume.pdf" download="Kusa_Karthik_Resume.pdf">Download resume</a><img class="cv" src="resume.png" alt="Preview of Kusa Karthik’s resume" loading="lazy"></section>
+<section id="contact"><h2>Have an interesting opportunity or idea? Let’s connect.</h2><p><a href="mailto:kusakarthikreddy62@gmail.com">kusakarthikreddy62@gmail.com</a></p><p class="row"><a class="b" href="https://www.linkedin.com/in/kusa-karthik-reddy-53632a340/" target="_blank" rel="noopener">LinkedIn</a><a class="b" href="https://github.com/kusakarthikreddy62" target="_blank" rel="noopener">GitHub</a><a class="b" href="https://leetcode.com/u/kusakarthik/" target="_blank" rel="noopener">LeetCode</a></p></section></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script>
+const STATUS="Open to internships and entry-level roles"; // edit your availability here
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$('#status').textContent=STATUS;
+const menu=o=>{$('#nav').classList.toggle('open',o);$('#menu').setAttribute('aria-expanded',o)};
+$('#menu').onclick=()=>menu(!$('#nav').classList.contains('open'));$$('nav a').forEach(a=>a.onclick=()=>menu(false));
+$$('.tabs button').forEach(b=>b.onclick=()=>{$$('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('.orbit').forEach((u,i)=>u.hidden=i!=b.dataset.i)});
+const spy=()=>{const h=document.documentElement;$('#bar').style.width=100*scrollY/(h.scrollHeight-innerHeight)+'%';let id='home';$$('section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight/2)id=s.id});$$('nav a').forEach(a=>a.classList.toggle('on',a.hash=='#'+id))};addEventListener('scroll',spy);spy();
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;let mx=0,my=0;
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;$('#cur').style.left=e.clientX+'px';$('#cur').style.top=e.clientY+'px';if(!still)$('#me').style.transform=`translate(${mx*-14}px,${my*-10}px) rotateY(${mx*10}deg) rotateX(${my*-7}deg)`});
+if(!still)$$('.b').forEach(b=>{b.onpointermove=e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.15}px,${(e.clientY-r.top-r.height/2)*.25}px)`};b.onpointerleave=()=>b.style.transform=''});
+addEventListener('load',()=>{const c=$('#gl'),stage=c.parentNode;let r;
+try{r=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:true})}catch(e){stage.classList.add('nogl');return}
+const low=innerWidth<900||(navigator.hardwareConcurrency||8)<=4,s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,50);cam.position.z=11.5;
+r.setPixelRatio(Math.min(devicePixelRatio,low?1.25:1.75));r.shadowMap.enabled=!low;r.toneMapping=THREE.ACESFilmicToneMapping;
+// studio reflections for the metal
+const env=new THREE.Scene(),pm=new THREE.PMREMGenerator(r);env.background=new THREE.Color(0x56616f);
+[[0xffffff,0,8,2],[0x7fa6e0,-8,0,0],[0xfff0dc,8,2,4]].forEach(([col,x,y,z])=>{const p=new THREE.Mesh(new THREE.SphereGeometry(3,16,16),new THREE.MeshBasicMaterial({color:col}));p.position.set(x,y,z);env.add(p)});
+s.environment=pm.fromScene(env,.04).texture;
+const g=new THREE.Group(),mat=col=>new THREE.MeshStandardMaterial({color:col,metalness:1,roughness:.18});
+const add=(geo,col,x=0,y=0,z=0)=>{const o=new THREE.Mesh(geo,mat(col));o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;g.add(o);return o};
+const rings=[[2.8,.09,1.3,0xd5dbe3],[3.15,.035,1.75,0x6f93c4],[3.45,.015,1.5,0xd5dbe3]].map(([R,w,x,col])=>{const o=add(new THREE.TorusGeometry(R,w,20,160),col);o.rotation.x=x;return o});
+const bits=[add(new THREE.IcosahedronGeometry(.5,0),0x6f93c4,2.3,2.2),add(new THREE.TorusKnotGeometry(.42,.14,120,20),0xd5dbe3,-2.3,-1.6,1),add(new THREE.OctahedronGeometry(.3),0xd5dbe3,-2.4,1.9),add(new THREE.SphereGeometry(.22,32,32),0xd5dbe3,2.5,-2)];
+const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.Float32BufferAttribute(Array.from({length:low?240:750},()=>(Math.random()-.5)*8),3));
+const dots=new THREE.Points(pg,new THREE.PointsMaterial({color:0x6f93c4,size:.035,transparent:true,opacity:.7}));
+const sun=new THREE.DirectionalLight(0xffffff,1);sun.position.set(3,4,6);sun.castShadow=true;s.add(g,dots,sun);
+const draw=()=>r.render(s,cam),size=()=>{r.setSize(c.clientWidth,c.clientHeight,false);cam.aspect=c.clientWidth/c.clientHeight;cam.updateProjectionMatrix();draw()};
+addEventListener('resize',size);size();if(still)return;
+let id=0,seen=true;
+const loop=t=>{id=requestAnimationFrame(loop);g.rotation.y+=(mx*.8-g.rotation.y)*.05;g.rotation.x+=(my*.45-g.rotation.x)*.05;
+rings.forEach((o,i)=>o.rotation.y=Math.sin(t/2600+i*2)*.25);bits.forEach((o,i)=>{o.rotation.x=o.rotation.y=t/1600+i;o.position.z=Math.sin(t/1500+i*1.6)*.8});
+dots.rotation.y=t/30000;sun.position.x=3+mx*8;draw()};
+const run=()=>{cancelAnimationFrame(id);if(seen&&!document.hidden)id=requestAnimationFrame(loop)};
+const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting;run()});io.observe(stage);
+document.addEventListener('visibilitychange',run);
+addEventListener('pagehide',e=>{cancelAnimationFrame(id);if(!e.persisted){io.disconnect();removeEventListener('resize',size);document.removeEventListener('visibilitychange',run);r.dispose()}});
+addEventListener('pageshow',run);run()});
+</script><style>
+main{overflow-x:clip}
+#wipe{position:fixed;inset:0;background:#46668c;z-index:15;transform:scaleY(0);transform-origin:bottom;pointer-events:none}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}.w>span{display:inline-block}
+.marq{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);font:700 clamp(2rem,6vw,4.5rem)/1.6 'Bricolage Grotesque',sans-serif}.marq div{display:inline-block}
+.p>div:last-child{min-width:0}.art{transform-style:preserve-3d;background-image:radial-gradient(circle at var(--x,50%) var(--y,50%),#46668c88,transparent 55%)}
+::view-transition-old(root),::view-transition-new(root){animation:none}::view-transition-new(root){animation:circ .7s ease-in}@keyframes circ{from{clip-path:circle(0 at 92% 5%)}to{clip-path:circle(150% at 92% 5%)}}
+</style>
+<div id="wipe" aria-hidden="true"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(()=>{
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const all=s=>[...document.querySelectorAll(s)];
+if(!window.gsap||!window.ScrollTrigger)return;
+gsap.registerPlugin(ScrollTrigger);
+const split=h=>{h.setAttribute('aria-label',h.textContent);h.innerHTML=h.textContent.split(' ').map(w=>`<span class="w" aria-hidden="true"><span>${w}</span></span>`).join(' ')};
+all('h1,h2').forEach(h=>{split(h);h.style.animation='none';gsap.from(h.querySelectorAll('.w>span'),{yPercent:110,duration:.9,ease:'power4.out',stagger:.06,delay:h.tagName=='H1'?1:0,scrollTrigger:{trigger:h,start:'top 90%'}})});
+gsap.from('.stage img',{clipPath:'inset(100% 0 0 0)',duration:1.4,delay:1,ease:'power4.inOut'});
+gsap.to('.stage',{yPercent:12,ease:'none',scrollTrigger:{trigger:'#home',start:'top top',end:'bottom top',scrub:true}});
+all('.art').forEach(a=>{
+ gsap.from(a,{clipPath:'inset(0 100% 0 0)',duration:1.2,ease:'power3.inOut',scrollTrigger:{trigger:a,start:'top 80%'}});
+ a.style.transition='none';
+ a.onpointermove=e=>{const r=a.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;a.style.setProperty('--x',x*100+'%');a.style.setProperty('--y',y*100+'%');gsap.to(a,{rotateY:(x-.5)*12,rotateX:(.5-y)*12,transformPerspective:800,duration:.3})};
+ a.onpointerleave=()=>gsap.to(a,{rotateX:0,rotateY:0})});
+const rise=(s,trigger,from)=>gsap.from(s,{...from,opacity:0,stagger:.12,duration:.7,scrollTrigger:{trigger,start:'top 80%'}});
+rise('.time li','.time',{x:-60});rise('.wins li','.wins',{x:60});rise('.two>div','.two',{y:50});
+all('.tabs button').forEach(b=>b.addEventListener('click',()=>gsap.from('.orbit:not([hidden]) li',{scale:0,stagger:.04,ease:'back.out(2)',clearProps:'transform'})));
+const m=document.createElement('div');m.className='marq';m.setAttribute('aria-hidden','true');m.innerHTML='<div>'+'Python, React, FastAPI, TypeScript, Gemini API, Java. '.repeat(3)+'</div>';
+document.querySelector('#about').before(m);
+gsap.fromTo(m.firstChild,{x:0},{x:()=>-m.firstChild.offsetWidth/2,ease:'none',scrollTrigger:{trigger:m,start:'top bottom',end:'bottom top',scrub:1}});
+const w=document.querySelector('#wipe');let busy=false;
+all('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();if(busy)return;busy=true;
+ gsap.timeline({onComplete:()=>busy=false}).set(w,{transformOrigin:'bottom'}).to(w,{scaleY:1,duration:.4,ease:'power3.in'})
+ .add(()=>{document.querySelector(a.hash).scrollIntoView({behavior:'instant'});history.replaceState(null,'',a.hash)})
+ .set(w,{transformOrigin:'top'}).to(w,{scaleY:0,duration:.5,ease:'power3.out'})}));
+addEventListener('load',()=>ScrollTrigger.refresh());
+})();
+</script>
+<style>.p figure{min-width:0}.p .art{aspect-ratio:auto;padding:0;display:block}.art img{display:block;width:100%;height:auto}figcaption{font-size:.85rem;padding-top:10px}.flip figure{order:2}@media(max-width:900px){.flip figure{order:0}}</style>
+<style>@media(min-width:901px){.p.flip{grid-template-columns:1fr 1.3fr}}</style>
+<style>
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:30;background:var(--card);padding:8px}
+header{transition:padding .3s,box-shadow .3s}header.small{padding-block:6px;box-shadow:0 8px 24px #0001}#theme{min-width:44px}
+.name{display:block;font:700 clamp(3.4rem,9vw,7.6rem)/.95 'Bricolage Grotesque',sans-serif;letter-spacing:-.05em;margin:8px 0 18px}
+#home h1{font-size:clamp(1.7rem,3vw,2.7rem);color:var(--blue)}
+.stage{perspective:1000px}.stage img{box-shadow:0 30px 60px #0004,0 0 0 8px var(--card),0 0 0 9px var(--line)}
+.b{border-radius:99px;position:relative;overflow:hidden;z-index:0}.b::after{content:"";position:absolute;inset:0;background:var(--blue);transform:translateY(101%);transition:transform .3s;z-index:-1}.b:hover::after,.b:focus-visible::after{transform:none}.b:hover{color:#fff}
+.nogl{background:radial-gradient(ellipse,#8aa2c055,transparent 65%)}
+@media(max-width:900px){nav{display:flex;visibility:hidden;opacity:0;transform:translateY(-12px);transition:.25s}nav.open{visibility:visible;opacity:1;transform:none}#home{text-align:center}#home .row{justify-content:center}.stage{height:440px}}
+dialog{width:min(1000px,94vw);max-height:90vh;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:28px;margin:auto}dialog::backdrop{background:#0b1018cc;backdrop-filter:blur(6px)}dialog[open]{animation:in .4s}dialog img{width:100%}dialog ul{padding-left:20px}
+.time{position:relative;padding-left:28px}.time::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--blue);transform-origin:top;transform:scaleY(var(--g,1))}
+.wins{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}.wins li{border:0;border-left:3px solid var(--blue);background:var(--card);padding:22px;font-size:1.2rem}
+#contact h2{max-width:14em}#contact p>a:only-child{font:700 clamp(1.1rem,4.4vw,3.4rem) 'Bricolage Grotesque',sans-serif;overflow-wrap:anywhere}
+</style>
+<dialog id="dlg" aria-label="Project details"><button id="x">Close</button><div id="dbody"></div></dialog>
+<script>
+(()=>{
+const q=s=>document.querySelector(s),root=document.documentElement,t=q('#theme');
+const label=()=>{const d=root.classList.contains('dark');t.textContent=d?'☀':'☾';t.setAttribute('aria-label','Switch to '+(d?'light':'dark')+' theme')};
+const set=d=>{root.classList.toggle('dark',d);label()};
+t.onclick=()=>{const d=!root.classList.contains('dark');try{localStorage.setItem('theme',d?'dark':'light')}catch(e){}
+ document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches?document.startViewTransition(()=>set(d)):set(d)};
+label();
+addEventListener('scroll',()=>q('header').classList.toggle('small',scrollY>40),{passive:true});
+addEventListener('keydown',e=>{if(e.key=='Escape'&&q('#nav').classList.contains('open')){q('#menu').click();q('#menu').focus()}});
+document.querySelectorAll('article.p').forEach(a=>{const b=document.createElement('button');b.textContent='View full project';
+ b.onclick=()=>{const c=a.cloneNode(true),d=q('#dbody');c.querySelector('details').open=true;c.querySelectorAll('[style]').forEach(n=>n.removeAttribute('style'));c.querySelector('button').remove();
+ d.replaceChildren(...c.querySelector('figure').children,...c.lastElementChild.children);q('#dlg').showModal()};
+ a.querySelector('.row').append(b);a.querySelector('img').loading='lazy'});
+q('#x').onclick=()=>q('#dlg').close();
+if(window.gsap&&window.ScrollTrigger&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ gsap.from('.name',{yPercent:40,opacity:0,duration:1.1,delay:1,ease:'expo.out'});
+ gsap.fromTo('.time',{'--g':0},{'--g':1,ease:'none',scrollTrigger:{trigger:'.time',start:'top 80%',end:'bottom 60%',scrub:true}});
+}
+})();
+</script>
+<style>header>span{white-space:nowrap}</style>
+</body></html>
